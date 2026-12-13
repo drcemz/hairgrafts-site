@@ -159,3 +159,12 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
 /* Palette : "palette" dans src/_data/site.json → "green" (rappel du vert Wix) ou "blue" (version d'origine) */
 .palette-green{--pale:#e6f3ec}
 .palette-green .notice{border-left-color:#3f9a6e}
+
+/* WhatsApp et réseaux sociaux */
+.social{display:flex;gap:14px;margin-top:16px}
+.social a{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid #2f4b66;color:#fff}
+.social a:hover{background:#fff;color:var(--blue-deep)}
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#0b2a1a;text-decoration:none;font:600 16px var(--head);padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.wa-float:hover{background:#1ebe5b;color:#0b2a1a}
+.wa-float svg{width:26px;height:26px}
+@media (max-width:560px){.wa-float span{display:none}.wa-float{padding:14px}}

@@ -32,6 +32,7 @@
       <span class="topbar-address">{{ site.hospital }}, {{ site.addressShort }}</span>
       <span class="topbar-links">
         <a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a>
+        <a href="https://wa.me/{{ site.whatsapp }}" rel="noopener">WhatsApp</a>
         <a class="lang" href="{{ site.frenchSite }}" hreflang="fr">Français</a>
       </span>
     </div>
@@ -81,6 +82,11 @@
       </div>
       <div>
         <p><a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a></p>
+        <p class="social">
+          <a href="https://wa.me/{{ site.whatsapp }}" rel="noopener" aria-label="WhatsApp">{% include "icons/whatsapp.svg" %}</a>
+          {%- if site.social.youtube %}<a href="{{ site.social.youtube }}" rel="noopener" aria-label="YouTube">{% include "icons/youtube.svg" %}</a>{% endif %}
+          {%- if site.social.instagram %}<a href="{{ site.social.instagram }}" rel="noopener" aria-label="Instagram">{% include "icons/instagram.svg" %}</a>{% endif %}
+        </p>
       </div>
       <nav aria-label="Footer">
         <ul>
@@ -92,6 +98,7 @@
       </nav>
     </div>
   </footer>
+  <a class="wa-float" href="https://wa.me/{{ site.whatsapp }}" rel="noopener" aria-label="Contact us on WhatsApp">{% include "icons/whatsapp.svg" %}<span>WhatsApp</span></a>
   <script src="/assets/site.js" defer></script>
 </body>
 </html>
