@@ -26,8 +26,8 @@ h1,h2,h3,h4{font-family:var(--head);font-weight:600;line-height:1.15;letter-spac
 .header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px}
 .brand{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;line-height:1.15}
-.brand-name{font:700 22px/1 var(--head);color:var(--blue-deep)}
-.brand-sub{font-size:14px;color:var(--muted);margin-top:4px}
+.brand-name{font:700 clamp(26px,3vw,32px)/1 var(--head);color:var(--blue-deep)}
+.brand-sub{font-size:15px;color:var(--muted);margin-top:6px}
 .nav ul{list-style:none;margin:0;padding:0}
 .nav>ul{display:flex;gap:2px}
 .nav a{display:block;padding:10px 12px;text-decoration:none;color:var(--ink);font:500 15px/1.2 var(--head);border-bottom:2px solid transparent}
