@@ -11,7 +11,7 @@ cta: false
 ## Our adress
 
 {% for l in site.addressLines %}{{ l }}<br>{% endfor %}
-Tel: <a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a> or <a href="tel:{{ site.phoneUk }}">{{ site.phoneUk }}</a>
+Tel: <a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a>
 
 <p class="notice"><a href="/online-patient-health-form">To complete the online PATIENT HEALTH FORM CLICK HERE</a></p>
 

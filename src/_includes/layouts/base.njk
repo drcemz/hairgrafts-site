@@ -31,8 +31,6 @@
     <div class="wrap topbar-inner">
       <span class="topbar-address">{{ site.hospital }}, {{ site.addressShort }}</span>
       <span class="topbar-links">
-        <a href="tel:{{ site.phoneUk }}">{{ site.phoneUk }}</a>
-        <span aria-hidden="true">or</span>
         <a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a>
         <a class="lang" href="{{ site.frenchSite }}" hreflang="fr">Français</a>
       </span>
@@ -82,7 +80,6 @@
         <address>{% for l in site.addressLines %}{{ l }}<br>{% endfor %}</address>
       </div>
       <div>
-        <p><a href="tel:{{ site.phoneUk }}">{{ site.phoneUk }}</a></p>
         <p><a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a></p>
       </div>
       <nav aria-label="Footer">
