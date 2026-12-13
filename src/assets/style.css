@@ -3,17 +3,17 @@
   --ink:#14171a; --muted:#565e66; --line:#d9dee3; --bg:#ffffff;
   --blue:#123f6b; --blue-deep:#0b2a49; --pale:#eef3f8; --red:#c8102e;
   --max:1240px;
-  --head:"Archivo","Helvetica Neue",Arial,sans-serif;
-  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --head:"Raleway","Helvetica Neue",Arial,sans-serif;
+  --body:"Raleway","Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--body);overflow-x:clip;font-variant-numeric:lining-nums}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--blue);text-underline-offset:3px}
 a:hover{color:var(--red)}
 :focus-visible{outline:2px solid var(--red);outline-offset:2px}
-h1,h2,h3,h4{font-family:var(--head);font-weight:600;line-height:1.15;letter-spacing:-.01em}
+h1,h2,h3,h4{font-family:var(--head);font-weight:600;line-height:1.15;letter-spacing:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 max(4vw,16px)}
 .skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:10}
 
