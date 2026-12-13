@@ -1,0 +1,33 @@
+{
+  "url": "https://www.hairgrafts.co.uk",
+  "name": "Dr Cem Zeybek",
+  "tagline": "Hair Transplant Surgery",
+  "location": "Istanbul, TURKEY",
+  "hospital": "Kadikoy Florence Nightingale Hastanesi",
+  "addressLines": ["Kadikoy Florence Nightingale Hastanesi", "Bagdat Cad. No: 63", "Kiziltoprak, Kadikoy - ISTANBUL", "TURKEY"],
+  "addressShort": "Bagdat Cad. No: 63 Kadikoy - Istanbul, TURKEY",
+  "phoneUk": "+442080896547",
+  "phoneTr": "+905412503234",
+  "frenchSite": "http://www.hairgrafts.fr",
+  "tally": {
+    "contact": "TALLY_CONTACT_ID",
+    "health": "TALLY_HEALTH_ID"
+  },
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "Who we are", "url": "/who-we-are" },
+    { "label": "Hair Info", "url": "/hair-info", "children": [
+      { "label": "Male Pattern Hair Loss", "url": "/male-pattern-hair-loss" },
+      { "label": "Female Pattern Hair Loss", "url": "/female-pattern-hair-loss" },
+      { "label": "FUE", "url": "/fue-hair-transplant" },
+      { "label": "Receding Hairline", "url": "/hairline-restoration" },
+      { "label": "PRP", "url": "/prp" },
+      { "label": "Pre-operative instructions", "url": "/pre-operative-instructions-for-fue" },
+      { "label": "Medical travel", "url": "/how-to-organise-your-medical-travel" }
+    ]},
+    { "label": "Gallery", "url": "/gallery" },
+    { "label": "Cost", "url": "/hair-transplant-cost" },
+    { "label": "Blog", "url": "/blog" },
+    { "label": "Contact", "url": "/contact" }
+  ]
+}

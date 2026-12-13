@@ -1,0 +1,100 @@
+{%- set canonical = site.url + (page.url | cleanUrl) -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  {%- if description %}
+  <meta name="description" content="{{ description }}">
+  {%- endif %}
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:type" content="{{ ogType or 'website' }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ ogDescription or description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:site_name" content="Hair Transplant - FUE - Turkey">
+  {%- if ogImage %}
+  <meta property="og:image" content="{{ site.url }}{{ ogImage }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Blog" href="/blog-feed.xml">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  {%- if jsonld %}
+  <script type="application/ld+json">{{ jsonld | safe }}</script>
+  {%- endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="topbar-address">{{ site.hospital }}, {{ site.addressShort }}</span>
+      <span class="topbar-links">
+        <a href="tel:{{ site.phoneUk }}">{{ site.phoneUk }}</a>
+        <span aria-hidden="true">or</span>
+        <a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a>
+        <a class="lang" href="{{ site.frenchSite }}" hreflang="fr">Français</a>
+      </span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-name">{{ site.name }}</span>
+        <span class="brand-sub">{{ site.tagline }} · {{ site.location }}</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Site">
+        <ul>
+        {%- for item in site.nav %}
+          <li{% if item.children %} class="has-sub"{% endif %}>
+            <a href="{{ item.url }}"{% if (page.url | cleanUrl) == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+            {%- if item.children %}
+            <ul class="sub">
+              {%- for c in item.children %}<li><a href="{{ c.url }}">{{ c.label }}</a></li>{% endfor %}
+            </ul>
+            {%- endif %}
+          </li>
+        {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  {%- if cta !== false %}
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <p class="cta-text">Find answers to all your questions</p>
+      <a class="btn" href="/contact">{{ ctaLabel or "Book a Free Online Consultation with Dr Cem Zeybek" }}</a>
+    </div>
+  </section>
+  {%- endif %}
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">© 2020 Dr Cem Zeybek</p>
+        <address>{% for l in site.addressLines %}{{ l }}<br>{% endfor %}</address>
+      </div>
+      <div>
+        <p><a href="tel:{{ site.phoneUk }}">{{ site.phoneUk }}</a></p>
+        <p><a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/hair-info">Hair Info</a></li>
+          <li><a href="/hair-transplant-cost">Cost</a></li>
+          <li><a href="/online-patient-health-form">Online Patient Health Form</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>

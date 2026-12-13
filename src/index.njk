@@ -1,0 +1,74 @@
+---
+layout: layouts/base.njk
+permalink: /index.html
+title: "Hair Transplant - FUE - Turkey"
+description: "Among the best clinic for Hair Transplant in Turkey - Dr Cem Zeybek - FUE - Hair Implants"
+jsonld: '{"@context":"https://schema.org/","@type":"WebSite","name":"Hair Transplant - FUE - Turkey","url":"https://www.hairgrafts.co.uk"}'
+cta: false
+---
+<section class="hero">
+  <div class="wrap">
+    <h1><a href="/">Hair Transplant in Turkey</a></h1>
+    <p>Discover The Best Experience For Hair Transplant in Turkey</p>
+    <a class="btn btn-light" href="/contact">Request a free online consultation – Let's go !</a>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cards">
+    <div class="card">
+      <h2>Male Pattern Hair Loss</h2>
+      <p>Men who suffer from male pattern hair loss have an increased activity of the enzyme 5-alpha reductase ..</p>
+      <a class="more" href="/male-pattern-hair-loss">Read more →</a>
+    </div>
+    <div class="card">
+      <h2>Female Pattern Hair Loss</h2>
+      <p>It is important to evaluate thyroid fonction, ferritin and vitamin D levels to exclude factors that may...</p>
+      <a class="more" href="/female-pattern-hair-loss">Read more →</a>
+    </div>
+    <div class="card">
+      <h2>Receding Hairline</h2>
+      <p>Receding hairline in men is a consequence of androgenic baldness. It is posiible to regain the..</p>
+      <a class="more" href="/hairline-restoration">Read more →</a>
+    </div>
+  </div>
+
+  <section class="section">
+    <h4 class="h">Discover The Best Experience For Hair Transplant in Turkey</h4>
+    <ul class="ticks">
+      <li><h3>Among the best hair transplant choices in Turkey</h3></li>
+      <li><h3><a href="/gallery">FUE Expert</a></h3></li>
+      <li><h3>Expert of the frontal hairline restoration</h3></li>
+      <li><h4>Get your personalised treatment plan in 1 business day</h4></li>
+      <li><h3>Highly efficient hair regrowth and natural results</h3></li>
+      <li><h4><a href="/gallery">Hair transplant before and after</a></h4></li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <ul class="links3">
+      <li><h4><a href="/who-we-are">Dr Cem Zeybek</a></h4></li>
+      <li><h4><a href="/who-we-are">The Hospital</a></h4></li>
+      <li><h4><a href="/how-to-organise-your-medical-travel">How to organise your medical travel for hair implants ?</a></h4></li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h4 class="h">Latest posts</h4>
+    <ul class="post-list" style="padding:0">
+    {%- for post in collections.posts | head(3) %}
+      <li class="post-card">
+        {%- if post.data.image %}<a href="{{ post.url | cleanUrl }}"><img src="{{ post.data.image }}" alt="{{ post.data.title }}" loading="lazy"></a>{% endif %}
+        <div class="body"><h2><a href="{{ post.url | cleanUrl }}">{{ post.data.title }}</a></h2></div>
+      </li>
+    {%- endfor %}
+    </ul>
+  </section>
+</div>
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <p class="cta-text">&gt; Request a free online consultation</p>
+    <a class="btn" href="/contact">Let's go !</a>
+  </div>
+</section>

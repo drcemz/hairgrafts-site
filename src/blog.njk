@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+permalink: /blog.html
+title: "Blog | Hairgrafts.co.uk - Hair Transplant in Turkey"
+description: "Hair Transplant Blog - Turkey - Dr Cem Zeybek"
+---
+<header class="page-head"><div class="wrap"><h1>Blog - Hair Transplant in Turkey</h1></div></header>
+<ul class="wrap post-list">
+{%- for post in collections.posts %}
+  <li class="post-card">
+    {%- if post.data.image %}<a href="{{ post.url | cleanUrl }}"><img src="{{ post.data.image }}" alt="{{ post.data.title }}" loading="lazy"></a>{% endif %}
+    <div class="body">
+      <p class="meta" style="margin:0 0 6px;color:#5b6b6c;font-size:14px">Dr Cem Zeybek · {{ post.date | niceDate }}</p>
+      <h2><a href="{{ post.url | cleanUrl }}">{{ post.data.title }}</a></h2>
+    </div>
+  </li>
+{%- endfor %}
+</ul>

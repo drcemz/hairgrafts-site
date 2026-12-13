@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+ogType: article
+cta: false
+---
+<article class="wrap post">
+  <p class="back"><a href="/blog">← All posts</a></p>
+  <h1>{{ h1 or title }}</h1>
+  <p class="meta">{{ author or "Dr Cem Zeybek" }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time></p>
+  {%- if image %}
+  <img class="post-image" src="{{ image }}" alt="{{ imageAlt or '' }}">
+  {%- endif %}
+  <div class="prose-body">
+    {{ content | safe }}
+  </div>
+  <p class="back"><a href="/blog">← All posts</a></p>
+</article>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"author":{"@type":"Person","name":"Dr Cem Zeybek","url":"{{ site.url }}/who-we-are"},"datePublished":"{{ page.date | isoDate }}","dateModified":"{{ (updated or page.date) | isoDate }}"{% if image %},"image":"{{ site.url }}{{ image }}"{% endif %},"mainEntityOfPage":"{{ site.url }}{{ page.url | cleanUrl }}"}</script>

@@ -1,0 +1,7 @@
+# Redirections 301 – migration Wix (voir inventaire-hairgrafts.md)
+/covid-patient-safety-hair-implants   /fue-hair-transplant   301
+/profile/cemze/profile                /who-we-are            301
+/profile/*                            /who-we-are            301
+/blog/categories/*                    /blog                  301
+/blog/page/*                          /blog                  301
+/index.html                           /                      301
