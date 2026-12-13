@@ -155,3 +155,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
   .topbar-address{display:none}
 }
 @media (max-width:560px){.gallery{grid-template-columns:minmax(0,1fr)}}
+
+/* Palette : "palette" dans src/_data/site.json → "green" (rappel du vert Wix) ou "blue" (version d'origine) */
+.palette-green{--pale:#e6f3ec}
+.palette-green .notice{border-left-color:#3f9a6e}
