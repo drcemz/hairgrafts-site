@@ -9,7 +9,7 @@ aside:
     alt: "PRP kit - Dr Cem Zeybek"
     caption: "PRP Kit"
 ---
-## What is PRP ?
+## What is PRP?
 
 PRP (Platelet Rich Plasma) is a blood plasma obtained from the person's own blood which is re-injected into the scalp after centrifuged and prepared by using a kit. The PRP contains growth factors.
 
@@ -19,7 +19,7 @@ It is an autologous treatment that poses no risk to the person even if it is a b
 
 PRP has been a part of the treatment tools against hair loss for a few years. It can be used for early balding to reduce hair fall and to regrow hair in repeated sessions or during the hair transplant surgery to stimulate the dormant follicles and increase the hair density.
 
-Apart from hair transplant surgery, when PRP is done in repeated sessions, it stimulates the proliferation and differentiation of stem cells within the bulge area of hair follicles. Scientific publications cite an increase in density up to 27 hairs/cm2  after 3 sessions of PRP injected in the scalp within the sparse area at 1 month interval.
+Apart from hair transplant surgery, when PRP is done in repeated sessions, it stimulates the proliferation and differentiation of stem cells within the bulge area of hair follicles. Scientific publications cite an increase in density up to 27 hairs/cm2 after 3 sessions of PRP injected in the scalp within the sparse area at 1 month interval.
 
 The patients treated showed a significant improvement with an increase of 18 hairs in the target area and mean hair density increased to 27,2 (number of hairs / cm2) compared to baseline values. A small amount of vascularity around hair follicles in the treated skin is also noticed.
 

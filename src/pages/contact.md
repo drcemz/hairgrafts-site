@@ -8,7 +8,7 @@ cta: false
 <div class="contact-grid">
 <div>
 
-## Our adress
+## Our address
 
 {% for l in site.addressLines %}{{ l }}<br>{% endfor %}
 Tel: <a href="tel:{{ site.phoneTr }}">{{ site.phoneTr }}</a>

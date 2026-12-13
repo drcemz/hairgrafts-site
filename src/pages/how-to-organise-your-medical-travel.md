@@ -6,7 +6,7 @@ h1: "How to organise your medical travel to Istanbul ?"
 ---
 ## Step 1
 
-You can contact us by WhatsApp, telephone or e-mail to state your request. We will respond you quickly through the photos you will send us after we evaluate them to realize your estimated quote.
+You can contact us by WhatsApp, telephone or e-mail to state your request. We will respond to you quickly through the photos you will send us after we evaluate them to realize your estimated quote.
 
 ## Step 2
 
@@ -14,28 +14,28 @@ You will send us the requested photos. In order to speed up the process, you mus
 
 ## Step 3
 
-Once your photos and health form have been reviewed, we will contact you for a free online consultation with Dr Cem Zeybek through WhatsApp or FaceTime. We will send you a detailed quote. After you confirm, we will set the surgery appointment. We will take care of booking your hotel close to the hospital  at a negotiated price after informing us about the dates of your arrival and departure.
+Once your photos and health form have been reviewed, we will contact you for a free online consultation with Dr Cem Zeybek through WhatsApp or FaceTime. We will send you a detailed quote. After you confirm, we will set the surgery appointment. We will take care of booking your hotel close to the hospital at a negotiated price after informing us about the dates of your arrival and departure.
 
 ### Additional information
 
-**What is included in your quote ?**
+**What is included in your quote?**
 
 - Transfers between airport - hotel and hotel - airport
 - Travel between the hotel and the hospital
 - The pre-operative consultation of the plastic surgery, hair transplant surgery or aesthetic treatments with Dr Zeybek
 - The hospital cost
 
-**What is not included in the quote ?**
+**What is not included in the quote?**
 
 The round trip flight tickets and the hotel remain at your expense.
 
-**Accomodation**
+**Accommodation**
 
 Our patients are free to choose another hotel to book themselves but we recommend to book one of the hotels in Kadikoy district close to the hospital as it is not easy to get around Istanbul because of heavy traffic.
 
-**How to reach to Istanbul ?**
+**How to get to Istanbul?**
 
-Nearly all major airlines fly to Istanbul. **Turkish Airlines**  and **Pegasus** offer direct flights from many cities at attractive prices.
+Nearly all major airlines fly to Istanbul. **Turkish Airlines** and **Pegasus** offer direct flights from many cities at attractive prices.
 
 [www.turkishairlines.com](http://www.turkishairlines.com)
 

@@ -9,7 +9,7 @@ aside:
     alt: "Hamilton-Norwood hair loss scale"
     caption: "Hamilton - Norwood Scale"
 ---
-Androgenetic baldness affects at least 50% of men at 50 and around 50% of women at 60. This type of baldness, common to both sexes, therefore affects men about a decade earlier than women. The frequency and severity increase with age , so that at least 80% of Caucasian men show some signs of male pattern baldness at age 70. The prevalence decreases to around 14% in Asian and African population.
+Androgenetic baldness affects at least 50% of men at 50 and around 50% of women at 60. This type of baldness, common to both sexes, therefore affects men about a decade earlier than women. The frequency and severity increase with age, so that at least 80% of Caucasian men show some signs of male pattern baldness at age 70. The prevalence decreases to around 14% in Asian and African population.
 
 Hair growth is under complex genetic and hormonal control, mainly regulated by androgens. The androgenic control of hair growth and hair loss in men involves an enzyme: 5-alpha reductase.
 
@@ -19,9 +19,9 @@ Dihydrotestosterone has 10 times more affinity for androgen receptors compared t
 
 Men who suffer from male pattern hair loss have an increased activity of the enzyme 5-alpha reductase in their hair follicles and the male bald scalp has an increased ability to convert testosterone to dihydrotestosterone.
 
-Human androgenetic alopecia is characterized by a reduction in the anagen phase and an increase in the telogen phase, leading to a gradual miniaturization of hair follicles. As a result, terminal hair transform into vellus hair decreasing the hair density.
+Human androgenetic alopecia is characterized by a reduction in the anagen phase and an increase in the telogen phase, leading to a gradual miniaturization of hair follicles. As a result, terminal hairs transform into vellus hair decreasing the hair density.
 
-Hair follicles in the frontal and vertex regions of the scalp respond to androgens by a reduced length of the anagen phase in genetically predisposed men. Thus, the vigor of the follicles decreases, the hair in these areas become thinner and less dense.
+Hair follicles in the frontal and vertex regions of the scalp respond to androgens by a reduced length of the anagen phase in genetically predisposed men. Thus, the vigor of the follicles decreases, the hair in these areas becomes thinner and less dense.
 
 It has been proved that the density of androgen receptors in men with androgenetic alopecia is higher at the frontal area than at the occipital area. This is the reason why male pattern balding usually begins in the frontal region.
 

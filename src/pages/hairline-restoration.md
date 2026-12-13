@@ -22,7 +22,7 @@ Many factors contribute to achieving a successful hairline restoration result:
 - Placing the hair grafts in the right regrowth angle and the right direction
 - Determining the correct number of grafts and the density of the micro-slots that will accommodate the grafts
 - Determining the correct placement of the midline frontal point
-- Determining  the shape and contour of the frontal hairline
+- Determining the shape and contour of the frontal hairline
 
 The front hairline of the temporal region also recedes due to hair loss. In this case, advancing this line with the frontal hair line should be a part of the hairline restoration strategy.
 
@@ -32,11 +32,11 @@ The frontal hairline is preserved in most of the female pattern baldness cases. 
 
 Unlike men, high hairline in women can be congenital or can be related to traction alopecia, trauma or cosmetic facial surgery.
 
-There are many key differences between female and male frontal hairline. The fontal hairline in women is more complex compared with men. Only a good understanding of these differences will allow a good hairline restoration result.
+There are many key differences between female and male frontal hairline. The frontal hairline in women is more complex compared with men. Only a good understanding of these differences will allow a good hairline restoration result.
 
 The main differences are:
 
-- The frontal hairline in men is farther from the glabella and has a square or an "M" shape. The typical frontal hairline in women has a oval shape.
+- The frontal hairline in men is farther from the glabella and has a square or an "M" shape. The typical frontal hairline in women has an oval shape.
 - The female frontal hairline has more variable shapes, more cowlicks that the hair grows in different direction and orientation.
 
 In some women, frontal hairline has an M-shape. This type of hairline creates an older and more masculine look; and tends to make the face appear larger.

@@ -4,9 +4,9 @@ title: "Cost of Hair Transplant in Turkey - Hairgrafts.co.uk"
 description: "Hair Transplant Surgery in Istanbul Turkey - FUE - Dr Cem Zeybek"
 h1: "Cost of Hair Transplant in Turkey"
 ---
-Turkey is one of the most leading medical tourism destinations in the world for aesthetic surgery and hair transplantation. There are many hair clinics and hair surgeons in Turkey and in 2019 around daily 1500 patients came from all over the world to have hair transplant surgery in Turkey. This success doesn't only depend on the number of good hair clinics and world-renowned hair surgeons for hair transplants in Turkey. Another important factor is that the prices are cheaper compared to other countries in Europe and there is no waiting time.
+Turkey is one of the leading medical tourism destinations in the world for aesthetic surgery and hair transplantation. There are many hair clinics and hair surgeons in Turkey and in 2019 around 1500 patients a day came from all over the world to have hair transplant surgery in Turkey. This success doesn't only depend on the number of good hair clinics and world-renowned hair surgeons for hair transplants in Turkey. Another important factor is that the prices are cheaper compared to other countries in Europe and there is no waiting time.
 
-Dr Cem Zeybek performs  hair transplants with FUE hair transplant technique which is the most modern technology. It is important to underline that Dr Cem Zeybek will be with you during the hair transplantation.
+Dr Cem Zeybek performs hair transplants with FUE hair transplant technique which is the most modern technology. It is important to underline that Dr Cem Zeybek will be with you during the hair transplantation.
 
 We offer an all inclusive hair transplant package in Istanbul Turkey. The price includes:
 
@@ -22,8 +22,8 @@ We offer an all inclusive hair transplant package in Istanbul Turkey. The price 
 - Hair transplant blood test
 - PRP treatment during your hair transplant surgery
 - Shampooing 24 hours or 48 hours after your hair transplantation
-- Post- hair transplant care products for 3 months
-- Post - operative follow-up for 1 year
+- Post-hair transplant care products for 3 months
+- Post-operative follow-up for 1 year
 
 \* The maximum number of hair implants required according to the degree of your baldness. Remember that hair loss is progressive and the hair transplant donor area is not expandable. There is no point in using the entire donor area if your baldness doesn't require it.
 
