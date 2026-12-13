@@ -16,7 +16,7 @@ We offer an all inclusive hair transplant package in Istanbul Turkey. The price 
 </div>
 
 - Airport - Hotel and Hotel - Airport transfers
-- 4 nights stay at the hotel by the sea
+- 4 nights stay at the hotel with breakfast
 - Translator and 24/7 hosting service
 - Transports between the hotel and the hospital during your stay
 - Hair transplant blood test
