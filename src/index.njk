@@ -7,13 +7,27 @@ jsonld: '{"@context":"https://schema.org/","@type":"WebSite","name":"Hair Transp
 cta: false
 ---
 <section class="hero">
-  <div class="wrap hero-inner">
-    <div>
-    <h1><a href="/">Hair Transplant in Turkey</a></h1>
-    <p>Discover The Best Experience For Hair Transplant in Turkey</p>
-    <a class="btn btn-light" href="/contact">Request a free online consultation – Let's go !</a>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div>
+        <h1><a href="/">Hair Transplant in Turkey</a></h1>
+        <p>Discover The Best Experience For Hair Transplant in Turkey</p>
+        <div class="hero-actions">
+          <a class="btn" href="/contact">Request a free online consultation</a>
+          <a class="tel" href="tel:{{ site.phoneUk }}">{{ site.phoneUk }}</a>
+        </div>
+      </div>
+      <figure>
+        <img src="/images/fue-before-after-dr-cem-zeybek-2.jpg" alt="FUE hair transplant before and after - Dr Cem Zeybek" width="1110" height="367">
+        <figcaption>FUE hair transplant, before and after. <a href="/gallery" style="color:#fff">Hair transplant before and after</a></figcaption>
+      </figure>
     </div>
-    <img class="hero-img" src="/images/hero-hair-transplant-turkey.jpg" alt="Hair transplant in Turkey" width="1000" height="667">
+    <ul class="facts">
+      <li><b>1994</b><span>First hair transplant by Dr Zeybek</span></li>
+      <li><b>1 patient</b><span>a day, with Dr Zeybek in theatre</span></li>
+      <li><b>4 nights</b><span>hotel by the sea included</span></li>
+      <li><b>JCI</b><span>certified hospital in Istanbul</span></li>
+    </ul>
   </div>
 </section>
 
@@ -22,21 +36,21 @@ cta: false
     <div class="card">
       <h2>Male Pattern Hair Loss</h2>
       <p>Men who suffer from male pattern hair loss have an increased activity of the enzyme 5-alpha reductase ..</p>
-      <a class="more" href="/male-pattern-hair-loss">Read more →</a>
+      <a class="more" href="/male-pattern-hair-loss">Read more</a>
     </div>
     <div class="card">
       <h2>Female Pattern Hair Loss</h2>
       <p>It is important to evaluate thyroid fonction, ferritin and vitamin D levels to exclude factors that may...</p>
-      <a class="more" href="/female-pattern-hair-loss">Read more →</a>
+      <a class="more" href="/female-pattern-hair-loss">Read more</a>
     </div>
     <div class="card">
       <h2>Receding Hairline</h2>
       <p>Receding hairline in men is a consequence of androgenic baldness. It is posiible to regain the..</p>
-      <a class="more" href="/hairline-restoration">Read more →</a>
+      <a class="more" href="/hairline-restoration">Read more</a>
     </div>
   </div>
 
-  <section class="section">
+  <section class="section split">
     <h4 class="h">Discover The Best Experience For Hair Transplant in Turkey</h4>
     <ul class="ticks">
       <li><h3>Among the best hair transplant choices in Turkey</h3></li>
@@ -47,31 +61,40 @@ cta: false
       <li><h4><a href="/gallery">Hair transplant before and after</a></h4></li>
     </ul>
   </section>
-
-  <section class="section">
-    <ul class="links3">
-      <li><h4><a href="/who-we-are">Dr Cem Zeybek</a></h4></li>
-      <li><h4><a href="/who-we-are">The Hospital</a></h4></li>
-      <li><h4><a href="/how-to-organise-your-medical-travel">How to organise your medical travel for hair implants ?</a></h4></li>
-    </ul>
-  </section>
-
-  <section class="section">
-    <h4 class="h">Latest posts</h4>
-    <ul class="post-list" style="padding:0">
-    {%- for post in collections.posts | head(3) %}
-      <li class="post-card">
-        {%- if post.data.image %}<a href="{{ post.url | cleanUrl }}"><img src="{{ post.data.image }}" alt="{{ post.data.title }}" loading="lazy"></a>{% endif %}
-        <div class="body"><h2><a href="{{ post.url | cleanUrl }}">{{ post.data.title }}</a></h2></div>
-      </li>
-    {%- endfor %}
-    </ul>
-  </section>
 </div>
+
+<section class="pale section">
+  <div class="wrap doctor">
+    <figure style="margin:0">
+      <img src="/images/dr-cem-zeybek.jpg" alt="Dr Cem Zeybek" width="247" height="165" style="width:100%">
+      <figcaption>Dr Cem Zeybek, plastic surgeon</figcaption>
+    </figure>
+    <div>
+      <ul class="links3">
+        <li><h4><a href="/who-we-are">Dr Cem Zeybek</a></h4></li>
+        <li><h4><a href="/who-we-are">The Hospital</a></h4></li>
+        <li><h4><a href="/how-to-organise-your-medical-travel">How to organise your medical travel for hair implants ?</a></h4></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h4 class="h">Latest posts</h4>
+  <ul class="post-list" style="padding:0">
+  {%- for post in collections.posts | head(3) %}
+    <li class="post-card">
+      {%- if post.data.image %}<a href="{{ post.url | cleanUrl }}"><img src="{{ post.data.image }}" alt="{{ post.data.title }}" loading="lazy"></a>{% endif %}
+      <p style="margin:0;color:#565e66;font-size:15px">{{ post.date | niceDate }}</p>
+      <h2><a href="{{ post.url | cleanUrl }}">{{ post.data.title }}</a></h2>
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
 
 <section class="cta">
   <div class="wrap cta-inner">
-    <p class="cta-text">&gt; Request a free online consultation</p>
-    <a class="btn" href="/contact">Let's go !</a>
+    <p class="cta-text">Request a free online consultation</p>
+    <a class="btn btn-light" href="/contact">Let's go !</a>
   </div>
 </section>
