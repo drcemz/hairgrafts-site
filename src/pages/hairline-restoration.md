@@ -4,7 +4,6 @@ title: "Receding Hairline - Hairline Restoration Turkey | Hairgrafts.co.uk"
 description: "Receding Hairline - Hair Transplant in Turkey - Istanbul - FUE - Hair Loss Treatment for Men and Women"
 h1: "Receding Hairline - Hairline Restoration Turkey"
 kicker: Hair Info
-ctaLabel: "Book a Free Online Skype Consultation"
 ---
 ## Receding Hairline in Men
 

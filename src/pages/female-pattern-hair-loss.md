@@ -4,7 +4,6 @@ title: "Female Pattern Hair Loss | Hair Transplant - FUE - Turkey"
 description: "Hair loss treatment for women - Hair Transplant for women in Turkey - Istanbul - Dr Cem Zeybek"
 h1: "Female Pattern Hair Loss"
 kicker: Hair Info
-ctaLabel: "Book a Free Online Skype Consultation"
 aside:
   - src: /images/ludwig-scale.jpg
     alt: "Ludwig Scale for Female Hair Loss"

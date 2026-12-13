@@ -4,7 +4,6 @@ title: "PRP Hair Loss Treatment| Hairgrafts.co.uk"
 description: "PRP Hair Loss Treatment - Hair Transplant Surgery in Turkey - FUE - Dr Cem Zeybek"
 h1: "PRP (Platelet Rich Plasma)"
 kicker: Hair Info
-ctaLabel: "Book a Free Online Skype Consultation"
 aside:
   - src: /images/prp-kit-dr-cem-zeybek.jpg
     alt: "PRP kit - Dr Cem Zeybek"

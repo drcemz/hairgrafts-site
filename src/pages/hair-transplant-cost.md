@@ -11,7 +11,7 @@ Dr Cem Zeybek performs  hair transplants with FUE hair transplant technique whic
 We offer an all inclusive hair transplant package in Istanbul Turkey. The price includes:
 
 <div class="price-box notice">
-  <p style="font:600 40px/1.1 Georgia,serif;margin:0;color:#164f49">£1550</p>
+  <p style="font:600 40px/1.1 Georgia,serif;margin:0;color:#164f49">£2250</p>
   <p style="margin:.3em 0 0">Maximum FUE grafts in one session tailored to your needs*</p>
 </div>
 
@@ -20,8 +20,6 @@ We offer an all inclusive hair transplant package in Istanbul Turkey. The price 
 - Translator and 24/7 hosting service
 - Transports between the hotel and the hospital during your stay
 - Hair transplant blood test
-- COVID-19 test 24 hours before intervention during the pandemic
-- Hygiene kit with enough masks and hand sanitiser during your stay in Turkey
 - PRP treatment during your hair transplant surgery
 - Shampooing 24 hours or 48 hours after your hair transplantation
 - Post- hair transplant care products for 3 months

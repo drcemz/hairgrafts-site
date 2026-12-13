@@ -4,7 +4,6 @@ title: "FUE Hair Transplant in Turkey | Hairgrafts.co.uk"
 description: "Best choice for Hair Transplant Surgery in Turkey - Hair Implants - FUE - Dr Cem Zeybek"
 h1: "FUE Hair Transplant in Turkey"
 kicker: Hair Info
-ctaLabel: "Book a Free Online Skype Consultation"
 aside:
   - src: /images/hair-grafts-dr-cem-zeybek.jpg
     alt: "Hair grafts - Dr Cem Zeybek"

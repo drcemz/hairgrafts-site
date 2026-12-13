@@ -3,7 +3,6 @@ permalink: /how-to-organise-your-medical-travel.html
 title: "How to organise your medical travel | Hair Transplant - FUE - Turkey"
 description: "Hair Loss Best Treatment in Turkey - Dr Cem Zeybek - Hair Transplant Surgery - FUE"
 h1: "How to organise your medical travel to Istanbul ?"
-ctaLabel: "Book a Free Online Skype Consultation"
 ---
 ## Step 1
 
@@ -15,7 +14,7 @@ You will send us the requested photos. In order to speed up the process, you mus
 
 ## Step 3
 
-Once your photos and health form have been reviewed, we will contact you for a free online consultation with Dr Cem Zeybek through Skype or Facetime. We will send you a detailed quote. After you confirm, we will set the surgery appointment. We will take care of booking your hotel close to the hospital  at a negotiated price after informing us about the dates of your arrival and departure.
+Once your photos and health form have been reviewed, we will contact you for a free online consultation with Dr Cem Zeybek through WhatsApp or FaceTime. We will send you a detailed quote. After you confirm, we will set the surgery appointment. We will take care of booking your hotel close to the hospital  at a negotiated price after informing us about the dates of your arrival and departure.
 
 ### Additional information
 
