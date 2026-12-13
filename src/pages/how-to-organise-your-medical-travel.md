@@ -31,8 +31,6 @@ The round trip flight tickets and the hotel remain at your expense.
 
 **Accomodation**
 
-The hospital is located on the Asian side of Istanbul. We have chosen a nearby hotel at a negotiated price. The hotel is in a quiet location by the sea near the park. It features an outdoor swimming pool and gym. The price is 52 € / night and 62 € / night for a double room including open buffet breakfast.
-
 Our patients are free to choose another hotel to book themselves but we recommend to book one of the hotels in Kadikoy district close to the hospital as it is not easy to get around Istanbul because of heavy traffic.
 
 **How to reach to Istanbul ?**
