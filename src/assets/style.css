@@ -30,7 +30,7 @@ h1,h2,h3,h4{font-family:var(--head);font-weight:600;line-height:1.15;letter-spac
 .brand-sub{font-size:15px;color:var(--muted);margin-top:6px}
 .nav ul{list-style:none;margin:0;padding:0}
 .nav>ul{display:flex;gap:2px}
-.nav a{display:block;padding:10px 12px;text-decoration:none;color:var(--ink);font:500 15px/1.2 var(--head);border-bottom:2px solid transparent}
+.nav a{display:block;padding:10px 13px;text-decoration:none;color:var(--ink);font:600 17px/1.2 var(--head);border-bottom:3px solid transparent}
 .nav a:hover{color:var(--blue)}
 .nav a[aria-current]{border-bottom-color:var(--red)}
 .has-sub{position:relative}
@@ -168,3 +168,13 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
 .wa-float:hover{background:#1ebe5b;color:#0b2a1a}
 .wa-float svg{width:26px;height:26px}
 @media (max-width:560px){.wa-float span{display:none}.wa-float{padding:14px}}
+
+/* Menu : passe en bouton « Menu » sous 1100 px pour rester lisible */
+.nav a{white-space:nowrap}
+@media (max-width:1100px){
+  .nav-toggle{display:block}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px max(4vw,16px)}
+  .nav.open{display:block}
+  .nav>ul{flex-direction:column}
+  .sub{display:block;position:static;border:0;padding:0 0 0 14px}
+}
