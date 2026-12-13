@@ -8,3 +8,8 @@
   Cache-Control: public, max-age=2592000
 /assets/*
   Cache-Control: public, max-age=604800
+# Adresses de test Cloudflare (aperçus) : jamais indexées par Google
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
