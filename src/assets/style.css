@@ -88,7 +88,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
 .hero-actions .tel{color:#fff;font:500 16px var(--head)}
 .hero figure{margin:0}
 .hero figcaption{color:#b9cde2;border-top-color:#2f5a85}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #2f5a85;margin:0;padding:0;list-style:none}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #2f5a85;margin:0;padding:0;list-style:none}
 .facts li{padding:22px 20px 26px 0;border-right:1px solid #2f5a85;margin-right:20px}
 .facts li:last-child{border-right:0}
 .facts b{display:block;font:700 clamp(26px,3vw,38px)/1 var(--head);color:#fff;margin-bottom:6px}
@@ -142,9 +142,9 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
   .aside{position:static}
   .cards,.links3{grid-template-columns:minmax(0,1fr)}
   .card{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding-right:0}
-  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts{grid-template-columns:minmax(0,1fr)}
   .facts li{margin-right:0;padding-left:16px;border-bottom:1px solid #2f5a85}
-  .facts li:nth-child(2n){border-right:0}
+  .facts li{border-right:0}
   .ticks{columns:1}
   .footer-inner{grid-template-columns:minmax(0,1fr)}
   .nav-toggle{display:block}
