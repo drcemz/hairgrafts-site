@@ -80,7 +80,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
 
 /* Accueil */
 .hero{background:var(--blue);color:#fff}
-.hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,88px)}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,88px)}
 .hero h1{font-size:clamp(38px,5.5vw,64px);line-height:1.02;margin:0 0 20px;color:#fff}
 .hero h1 a{color:#fff;text-decoration:none}
 .hero p{font-size:20px;color:#d7e3ef;margin:0 0 28px;max-width:520px}
@@ -178,3 +178,4 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
   .nav>ul{flex-direction:column}
   .sub{display:block;position:static;border:0;padding:0 0 0 14px}
 }
+.hero-fig img{width:100%;border-radius:0}
