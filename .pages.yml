@@ -16,6 +16,8 @@ content:
       - { name: title, label: Title (also the H1 and the URL), type: string, required: true }
       - { name: description, label: Meta description (Google), type: string }
       - { name: date, label: Publication date, type: date }
+      - { name: draft, label: Draft (not published on the live site), type: boolean, default: false }
+      - { name: reviewed, label: Medically reviewed on, type: date }
       - { name: author, label: Author, type: string, default: Dr Cem Zeybek }
       - { name: image, label: Main image, type: image }
       - { name: imageAlt, label: Image description (alt), type: string }

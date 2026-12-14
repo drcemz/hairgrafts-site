@@ -1,10 +1,20 @@
 ---
 permalink: /pre-operative-instructions-for-fue.html
 title: "Pre-operative instructions for FUE | Hair Transplant - FUE - Turkey"
-description: "FUE- Pre-operative instructions- Dr Cem Zeybek - Hair Transplant - Turkey"
+description: "How to prepare for your FUE hair transplant in Istanbul: medicines to stop 15 days before, smoking 1 week before, and what to do the day before and the morning of surgery."
 h1: "Pre-operative instructions for your FUE"
 kicker: Hair Info
 cta: false
+medical: true
+answer: |
+  <p><strong>15 days before:</strong> stop aspirin and anti-inflammatory painkillers (paracetamol is fine) and let your hair grow. <strong>7 days before:</strong> stop smoking and nicotine (until 15 days after), and food supplements. <strong>The day before:</strong> no alcohol. <strong>The morning of surgery:</strong> wash your hair, eat a full breakfast, no coffee or tea. Never stop an anticoagulant without asking the doctor who prescribed it.</p>
+faq:
+  - q: "Should I shave my head before the hair transplant?"
+    a: "No. Let your hair grow until the day of surgery: Dr Zeybek needs to see the bald and thinning areas and the direction of your hair. Your hair is cut to the ideal length (about 1 mm) just before the procedure."
+  - q: "Can I take painkillers before surgery?"
+    a: "Avoid aspirin and anti-inflammatory drugs such as ibuprofen, diclofenac or naproxen for 15 days before surgery, as they thin the blood. Paracetamol is fine."
+  - q: "I take blood thinners. What should I do?"
+    a: "Tell Dr Zeybek and list the medicine in your online health form. Never stop an anticoagulant without first asking the doctor who prescribed it."
 ---
 Once you decide on a hair transplant procedure and schedule the surgery date with us, you have to follow a few instructions for a smooth surgical procedure.
 

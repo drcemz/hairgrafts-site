@@ -179,3 +179,15 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
   .sub{display:block;position:static;border:0;padding:0 0 0 14px}
 }
 .hero-fig img{width:100%;border-radius:0}
+
+/* SEO hybride : réponse courte en tête de page, FAQ, références */
+.answer{border:1px solid var(--line);border-left:3px solid var(--red);padding:18px 22px;margin:0 0 28px;background:#fff}
+.palette-green .answer{border-left-color:#3f9a6e}
+.answer-label{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;margin:0 0 6px}
+.answer p:last-child,.answer ul:last-child{margin-bottom:0}
+.faq{border-top:1px solid var(--line);margin-top:40px;padding-top:8px}
+.faq-item{border-bottom:1px solid var(--line);padding:4px 0 10px}
+.faq-item h3{font-size:18px;margin:16px 0 6px}
+.refs{border-top:1px solid var(--line);margin-top:40px;font-size:15px}
+.facts.facts-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.facts.facts-4{grid-template-columns:minmax(0,1fr)}}

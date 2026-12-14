@@ -1,0 +1,14 @@
+{#- FAQ visible : mêmes questions que le JSON-LD FAQPage. Une question contenant « [TO CONFIRM » n'est affichée que sur les aperçus. -#}
+{%- set faqShown = [] -%}
+{%- for f in faq %}{% if env.showDrafts or ("[TO CONFIRM" not in (f.q + f.a)) %}{% set faqShown = (faqShown.push(f), faqShown) %}{% endif %}{% endfor -%}
+{%- if faqShown.length %}
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">{{ faqTitle or "Frequently asked questions" }}</h2>
+  {%- for f in faqShown %}
+  <div class="faq-item">
+    <h3>{{ f.q | safe }}</h3>
+    <p>{{ f.a | safe }}</p>
+  </div>
+  {%- endfor %}
+</section>
+{%- endif %}

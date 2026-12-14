@@ -10,7 +10,14 @@ layout: layouts/base.njk
 </header>
 <article class="wrap prose{% if aside %} with-aside{% endif %}">
   <div class="prose-body">
+    {%- if answer %}
+    <div class="answer">
+      <p class="answer-label">{{ answerLabel or "In short" }}</p>
+      {{ answer | safe }}
+    </div>
+    {%- endif %}
     {{ content | safe }}
+    {%- if faq %}{% include "faq.njk" %}{% endif %}
   </div>
   {%- if aside %}
   <aside class="aside">

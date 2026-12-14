@@ -1,8 +1,21 @@
 ---
 permalink: /how-to-organise-your-medical-travel.html
 title: "How to organise your medical travel | Hair Transplant - FUE - Turkey"
-description: "Hair Loss Best Treatment in Turkey - Dr Cem Zeybek - Hair Transplant Surgery - FUE"
+description: "Plan your hair transplant trip to Istanbul in 3 steps: send photos and the health form, free online consultation with Dr Cem Zeybek, then book flights for a 4-night stay."
 h1: "How to organise your medical travel to Istanbul ?"
+answer: |
+  <p>Organising a hair transplant in Istanbul takes 3 steps: send your photos and the online health form, have a <strong>free online consultation</strong> with Dr Cem Zeybek by WhatsApp or FaceTime, then confirm your date. The hair transplant package includes <strong>4 nights' hotel</strong> with breakfast and all transfers, so you only book your flights. British citizens can visit Turkey <strong>without a visa for up to 90 days</strong>.</p>
+faq:
+  - q: "How many nights do I need to stay in Istanbul?"
+    a: "The hair transplant package includes 4 nights' hotel with breakfast. Your first shampoo is done 24 or 48 hours after the procedure, before you fly home."
+  - q: "Do British citizens need a visa for Turkey?"
+    a: "No. According to the <a href=\"https://www.gov.uk/foreign-travel-advice/turkey/entry-requirements\" rel=\"noopener\">UK government's travel advice</a>, you can visit Turkey without a visa for up to 90 days in any 180-day period. Your passport must be valid for at least 150 days after the date you arrive."
+  - q: "Which airlines fly to Istanbul from the UK?"
+    a: "Nearly all major airlines fly to Istanbul. Turkish Airlines and Pegasus offer direct flights from many cities."
+  - q: "Will someone speak English with me in Istanbul?"
+    a: "Yes. A translator and a 24/7 hosting service are included, as well as transfers between the airport, the hotel and the hospital."
+  - q: "What happens after I return to the UK?"
+    a: "Post-operative follow-up for 1 year is included in the price, and aftercare products are provided for 3 months. You can reach the team on WhatsApp at any time."
 ---
 ## Step 1
 

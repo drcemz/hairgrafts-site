@@ -1,4 +1,5 @@
 import { feedPlugin } from "@11ty/eleventy-plugin-rss";
+import { jsonldGraph } from "./lib/jsonld.js";
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
@@ -16,8 +17,15 @@ export default function (eleventyConfig) {
     new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
   );
 
+  const cleanUrl = (url) => (url || "/").replace(/index\.html$/, "").replace(/\.html$/, "");
+  // JSON-LD de la page (voir lib/jsonld.js)
+  eleventyConfig.addFilter("jsonld", function () {
+    return jsonldGraph(this.ctx, cleanUrl);
+  });
+
+  // Brouillons d'articles (draft: true) : visibles sur les aperçus de branche, jamais publiés sur main.
   eleventyConfig.addCollection("posts", (api) =>
-    api.getFilteredByGlob("src/post/*.md").sort((a, b) => b.date - a.date)
+    api.getFilteredByGlob("src/post/*.md").filter((p) => p.data.permalink !== false).sort((a, b) => b.date - a.date)
   );
 
   eleventyConfig.addPlugin(feedPlugin, {

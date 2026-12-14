@@ -4,7 +4,9 @@
   "description": "",
   "scripts": {
     "build": "eleventy",
-    "start": "eleventy --serve"
+    "start": "eleventy --serve",
+    "check": "node scripts/seo-check.mjs",
+    "todo": "node scripts/todo-check.mjs"
   },
   "keywords": [],
   "author": "",
