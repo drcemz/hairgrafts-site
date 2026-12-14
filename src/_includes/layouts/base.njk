@@ -21,9 +21,7 @@
   <link rel="alternate" type="application/rss+xml" title="Blog" href="/blog-feed.xml">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
-  {%- if jsonld %}
-  <script type="application/ld+json">{{ jsonld | safe }}</script>
-  {%- endif %}
+  <script type="application/ld+json">{{ "" | jsonld | safe }}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

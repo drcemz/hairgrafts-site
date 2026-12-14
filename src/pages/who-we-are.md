@@ -1,12 +1,21 @@
 ---
 permalink: /who-we-are.html
 title: "Who we are | Hair Transplant - FUE - Turkey"
-description: "Dr Cem Zeybek - Hair implants in Istanbul - Turkey "
+description: "Dr Cem Zeybek, plastic surgeon trained in Toulouse, France, performing hair transplants since 1994 at Kadikoy Florence Nightingale Hospital in Istanbul."
 h1: "Dr Cem Zeybek"
 kicker: About Us
 aside:
   - src: /images/dr-cem-zeybek.jpg
     alt: "Dr Cem Zeybek"
+answer: |
+  <p>Dr Cem Zeybek is a <strong>plastic, reconstructive and aesthetic surgeon</strong>, trained at Paul Sabatier University in Toulouse, France. He performed his first hair transplant in <strong>1994</strong> and operates at <strong>Kadikoy Florence Nightingale Hospital</strong> in Istanbul. He is a member of the Turkish Society of Plastic, Reconstructive and Aesthetic Surgery.</p>
+faq:
+  - q: "Where was Dr Zeybek trained?"
+    a: "At Paul Sabatier University in Toulouse, France, where he graduated in 1995 and completed his residency in plastic, reconstructive and aesthetic surgery under Professor Michel Costagliola and Professor Jean-Pierre Chavoin."
+  - q: "Is Dr Zeybek authorised by the Turkish Ministry of Health for health tourism?"
+    a: "[TO CONFIRM: health tourism authorisation number]"
+  - q: "Which professional societies is Dr Zeybek a member of?"
+    a: "The Turkish Society of Plastic, Reconstructive and Aesthetic Surgery. [TO CONFIRM: other societies, e.g. ISHRS]"
 ---
 Dr Cem Zeybek graduated from Paul Sabatier University in Toulouse, France in 1995 and completed his residency in Plastic, Reconstructive and Aesthetic Surgery. He was a student of Professor Michel Costagliola and Professor Jean-Pierre Chavoin.
 

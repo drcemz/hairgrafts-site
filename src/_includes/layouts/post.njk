@@ -6,13 +6,26 @@ cta: false
 <article class="wrap post">
   <p class="back"><a href="/blog">← All posts</a></p>
   <h1>{{ h1 or title }}</h1>
-  <p class="meta">{{ author or "Dr Cem Zeybek" }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time></p>
+  <p class="meta">{{ author or "Dr Cem Zeybek" }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time>{% if reviewed %} · Medically reviewed by <a href="/who-we-are">Dr Cem Zeybek</a>, plastic surgeon, on <time datetime="{{ reviewed | isoDate }}">{{ reviewed | niceDate }}</time>{% endif %}</p>
+  {%- if draft %}<p class="notice"><strong>Draft</strong> – not published on www.hairgrafts.co.uk until Dr Zeybek approves it.</p>{% endif %}
   {%- if image %}
   <img class="post-image" src="{{ image }}" alt="{{ imageAlt or '' }}">
   {%- endif %}
   <div class="prose-body">
+    {%- if answer %}
+    <div class="answer">
+      <p class="answer-label">{{ answerLabel or "In short" }}</p>
+      {{ answer | safe }}
+    </div>
+    {%- endif %}
     {{ content | safe }}
+    {%- if faq %}{% include "faq.njk" %}{% endif %}
+    {%- if references %}
+    <section class="refs">
+      <h2>References</h2>
+      <ol>{% for r in references %}<li><a href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% if r.accessed %} (accessed {{ r.accessed }}){% endif %}</li>{% endfor %}</ol>
+    </section>
+    {%- endif %}
   </div>
   <p class="back"><a href="/blog">← All posts</a></p>
 </article>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"author":{"@type":"Person","name":"Dr Cem Zeybek","url":"{{ site.url }}/who-we-are"},"datePublished":"{{ page.date | isoDate }}","dateModified":"{{ (updated or page.date) | isoDate }}"{% if image %},"image":"{{ site.url }}{{ image }}"{% endif %},"mainEntityOfPage":"{{ site.url }}{{ page.url | cleanUrl }}"}</script>

@@ -1,8 +1,25 @@
 ---
 permalink: /hair-transplant-cost.html
-title: "Cost of Hair Transplant in Turkey - Hairgrafts.co.uk"
-description: "Hair Transplant Surgery in Istanbul Turkey - FUE - Dr Cem Zeybek"
+title: "Hair Transplant Cost Turkey: £2,250 All Inclusive | Hairgrafts.co.uk"
+description: "FUE hair transplant in Istanbul for £2,250 all inclusive: maximum grafts in one session, 4 nights' hotel, transfers, PRP, blood tests, aftercare and 1-year follow-up."
 h1: "Cost of Hair Transplant in Turkey"
+medical: true
+offer:
+  name: "All-inclusive FUE hair transplant package in Istanbul"
+  description: "FUE hair transplant with the maximum number of grafts needed in one session, 4 nights' hotel with breakfast, airport and hospital transfers, translator, blood test, PRP during surgery, first shampoo, aftercare products for 3 months and 1-year follow-up. Flights not included."
+answer: |
+  <p>A hair transplant with Dr Cem Zeybek in Istanbul costs <strong>£2,250, all inclusive</strong>. The price covers the FUE procedure with the maximum number of grafts your hair loss needs in one session, <strong>4 nights' hotel</strong> with breakfast, airport and hospital transfers, a translator, the pre-operative blood test, PRP during surgery, the first shampoo, aftercare products for 3 months and <strong>1 year of follow-up</strong>. Only your flights are extra.</p>
+faq:
+  - q: "How much does a hair transplant cost in Turkey with Dr Zeybek?"
+    a: "£2,250, all inclusive. This covers the FUE procedure, 4 nights' hotel with breakfast, transfers, a translator, blood tests, PRP during surgery, aftercare products for 3 months and 1 year of follow-up."
+  - q: "Does the price change with the number of grafts?"
+    a: "No. The £2,250 package includes the maximum number of FUE grafts your degree of baldness requires in one session. Dr Zeybek does not use more of the donor area than you need, because hair loss is progressive and the donor area cannot be replaced."
+  - q: "What is not included in the price?"
+    a: "Your return flights to Istanbul."
+  - q: "How does the price compare with a hair transplant in the UK?"
+    a: "According to the <a href='https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/hair-transplant/' rel='noopener'>NHS</a>, a hair transplant in the UK can cost between £1,000 and £30,000, depending on the extent of hair loss. In Istanbul with Dr Zeybek, the all-inclusive price is £2,250, hotel and transfers included."
+  - q: "Is there a deposit, and what happens if I need to cancel?"
+    a: "[TO CONFIRM: deposit amount, payment method and cancellation terms]"
 ---
 Turkey is one of the leading medical tourism destinations in the world for aesthetic surgery and hair transplantation. There are many hair clinics and hair surgeons in Turkey and in 2019 around 1500 patients a day came from all over the world to have hair transplant surgery in Turkey. This success doesn't only depend on the number of good hair clinics and world-renowned hair surgeons for hair transplants in Turkey. Another important factor is that the prices are cheaper compared to other countries in Europe and there is no waiting time.
 

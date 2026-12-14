@@ -82,5 +82,24 @@
   "social": {
     "youtube": "",
     "instagram": ""
+  },
+  "seo": {
+    "_comment": "Données pour le JSON-LD (phase 2). Laisser vide ce qui n'est pas confirmé : un champ vide n'est pas publié.",
+    "priceGBP": 2250,
+    "streetAddress": "Bagdat Cad. No: 63, Kiziltoprak",
+    "addressLocality": "Kadikoy, Istanbul",
+    "addressRegion": "Istanbul",
+    "postalCode": "",
+    "addressCountry": "TR",
+    "alumniOf": [
+      "Université Toulouse III - Paul Sabatier"
+    ],
+    "memberships": [
+      "Turkish Society of Plastic, Reconstructive and Aesthetic Surgery"
+    ],
+    "healthTourismLicence": "",
+    "hospitalAccreditations": [],
+    "sameAs": [],
+    "personSameAs": []
   }
 }
