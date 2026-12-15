@@ -107,7 +107,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
 .ticks li::before{content:"";position:absolute;left:0;top:24px;width:12px;height:2px;background:var(--red)}
 .ticks h3,.ticks h4{margin:0;font-size:18px;font-weight:500;font-family:var(--body)}
 .pale{background:var(--pale)}
-.doctor{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.doctor{display:grid;grid-template-columns:minmax(0,208px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .doctor p{max-width:680px}
 .links3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
 .links3 li{border-bottom:1px solid var(--line)}

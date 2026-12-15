@@ -16,7 +16,7 @@ layout: layouts/base.njk
   <aside class="aside">
     {%- for a in aside %}
     <figure>
-      <img src="{{ a.src }}" alt="{{ a.alt }}" loading="lazy">
+      <img src="{{ a.src }}" alt="{{ a.alt }}" loading="lazy"{% if a.width %} style="width:{{ a.width }}"{% endif %}>
       {%- if a.caption %}<figcaption>{{ a.caption }}</figcaption>{% endif %}
     </figure>
     {%- endfor %}
