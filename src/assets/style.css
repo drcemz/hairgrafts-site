@@ -179,3 +179,5 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
   .sub{display:block;position:static;border:0;padding:0 0 0 14px}
 }
 .hero-fig img{width:100%;border-radius:0}
+.gallery .wide{grid-column:1/-1}.gallery img{width:100%}
+.prose-body:has(> .gallery){max-width:none}
