@@ -181,3 +181,4 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-top:8px;bor
 .hero-fig img{width:100%;border-radius:0}
 .gallery .wide{grid-column:1/-1}.gallery img{width:100%}
 .prose-body:has(> .gallery){max-width:none}
+.doctor figcaption{border-top:0;padding-top:0}
