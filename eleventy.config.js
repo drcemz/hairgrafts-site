@@ -11,6 +11,7 @@ export default function (eleventyConfig) {
     (url || "/").replace(/index\.html$/, "").replace(/\.html$/, "")
   );
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
+  eleventyConfig.addFilter("year", () => new Date().getFullYear());
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("niceDate", (d) =>
     new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })

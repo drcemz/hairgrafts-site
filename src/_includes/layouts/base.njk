@@ -76,7 +76,7 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
-        <p class="footer-name">© 2020 Dr Cem Zeybek</p>
+        <p class="footer-name">© <span class="year">{{ "now" | year }}</span> Dr Cem Zeybek</p>
         <address>{% for l in site.addressLines %}{{ l }}<br>{% endfor %}</address>
       </div>
       <div>
