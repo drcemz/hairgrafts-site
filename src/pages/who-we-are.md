@@ -5,7 +5,7 @@ description: "Dr Cem Zeybek - Hair implants in Istanbul - Turkey "
 h1: "Dr Cem Zeybek"
 kicker: About Us
 aside:
-  - src: /images/dr-cem-zeybek.jpg
+  - src: /images/dr-cem-zeybek-portrait.jpg
     alt: "Dr Cem Zeybek"
 ---
 Dr Cem Zeybek graduated from Paul Sabatier University in Toulouse, France in 1995 and completed his residency in Plastic, Reconstructive and Aesthetic Surgery. He was a student of Professor Michel Costagliola and Professor Jean-Pierre Chavoin.
